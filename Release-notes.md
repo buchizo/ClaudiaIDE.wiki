@@ -1,3 +1,4 @@
+* May. 18, 2019 Ver 2.2.0 Decrease flickering
 * Feb. 11, 2019 Ver 2.1.0 Change support versions
 * Feb. 4, 2019 Ver 2.0.1 Fix issue #37
 * Feb. 1, 2019 Ver 2.0.0 Change to AsyncPackage (Fix issue #35)
