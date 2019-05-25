@@ -1,3 +1,4 @@
+* May. 26, 2019 Ver 2.2.4 fix: wrong color in designer window (#55)
 * May. 21, 2019 Ver 2.2.3 fix: crash on VS2017 (#51)
 * May. 20, 2019 Ver 2.2.2 more decrease flickering (maybe..)
 * May. 18, 2019 Ver 2.2.0 Decrease flickering
