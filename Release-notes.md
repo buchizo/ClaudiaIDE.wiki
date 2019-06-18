@@ -1,3 +1,4 @@
+* Jun. 18, 2019 Ver 2.2.6 fix: too much transparent for visualize history view
 * Jun. 8, 2019 Ver 2.2.5 fix: wrong color in change preview dialog (#57)
 * May. 26, 2019 Ver 2.2.4 fix: wrong color in designer window (#55)
 * May. 21, 2019 Ver 2.2.3 fix: crash on VS2017 (#51)
