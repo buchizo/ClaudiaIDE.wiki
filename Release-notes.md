@@ -1,3 +1,4 @@
+* Apr. 20, 2020 Ver 2.2.8 bug fix ([#62](https://github.com/buchizo/ClaudiaIDE/pull/65))
 * Dec. 28, 2019 Ver 2.2.7 add ViewBoxPointX property (#62) 
 * Jun. 18, 2019 Ver 2.2.6 fix: too much transparent for visualize history view
 * Jun. 8, 2019 Ver 2.2.5 fix: wrong color in change preview dialog (#57)
