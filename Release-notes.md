@@ -1,3 +1,4 @@
+* Aug. 2, 2020 Ver 2.2.10 add new option [#68](https://github.com/buchizo/ClaudiaIDE/pull/68)
 * Apr. 24, 2020 Ver 2.2.9 add new option [#66](https://github.com/buchizo/ClaudiaIDE/pull/66)
 * Apr. 20, 2020 Ver 2.2.8 bug fix ([#62](https://github.com/buchizo/ClaudiaIDE/pull/65))
 * Dec. 28, 2019 Ver 2.2.7 add ViewBoxPointX property (#62) 
