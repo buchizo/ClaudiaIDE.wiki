@@ -1,3 +1,4 @@
+* Sep. 12, 2020 Ver 2.2.12 support random images in SingleEach type [#71](https://github.com/buchizo/ClaudiaIDE/issues/71)
 * Sep. 12, 2020 Ver 2.2.12 add localize resource for menu
 * Aug. 31, 2020 Ver 2.2.11 add ClaudiaIDE menu from PR[#69](https://github.com/buchizo/ClaudiaIDE/pull/69)
 * Aug. 2, 2020 Ver 2.2.10 add new option [#68](https://github.com/buchizo/ClaudiaIDE/pull/68)
