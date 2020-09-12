@@ -1,3 +1,4 @@
+* Sep. 12, 2020 Ver 2.2.12 add localize resource for menu
 * Aug. 31, 2020 Ver 2.2.11 add ClaudiaIDE menu from PR[#69](https://github.com/buchizo/ClaudiaIDE/pull/69)
 * Aug. 2, 2020 Ver 2.2.10 add new option [#68](https://github.com/buchizo/ClaudiaIDE/pull/68)
 * Apr. 24, 2020 Ver 2.2.9 add new option [#66](https://github.com/buchizo/ClaudiaIDE/pull/66)
