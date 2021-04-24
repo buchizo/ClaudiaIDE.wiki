@@ -1,3 +1,4 @@
+* Apr. 24, 2021 Ver 2.2.16 add custom settings per solution [#74](https://github.com/buchizo/ClaudiaIDE/issues/74)
 * Feb. 9, 2021 Ver 2.2.15 merge PR [#73](https://github.com/buchizo/ClaudiaIDE/pull/73)
 * Oct. 22, 2020 Ver 2.2.14 fix default config.json
 * Sep. 12, 2020 Ver 2.2.13 support random images in SingleEach type [#71](https://github.com/buchizo/ClaudiaIDE/issues/71)
