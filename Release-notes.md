@@ -1,3 +1,4 @@
+* May. 9, 2021 Ver 2.2.17 fix [#76](https://github.com/buchizo/ClaudiaIDE/issues/76)
 * Apr. 24, 2021 Ver 2.2.16 add custom settings per solution [#74](https://github.com/buchizo/ClaudiaIDE/issues/74)
 * Feb. 9, 2021 Ver 2.2.15 merge PR [#73](https://github.com/buchizo/ClaudiaIDE/pull/73)
 * Oct. 22, 2020 Ver 2.2.14 fix default config.json
