@@ -1,3 +1,5 @@
+* Jun. 30, 2021 Ver 3.0.0.6 support Visual Studio 2022 preview 1
+* Jun. 30, 2021 Ver 2.2.19 fix [#84]
 * May. 28, 2021 Ver 2.2.18.1 add new `Background image limit to only editor window` option about [#78](https://github.com/buchizo/ClaudiaIDE/issues/78)
 * May. 9, 2021 Ver 2.2.17 fix [#76](https://github.com/buchizo/ClaudiaIDE/issues/76)
 * Apr. 24, 2021 Ver 2.2.16 add custom settings per solution [#74](https://github.com/buchizo/ClaudiaIDE/issues/74)
