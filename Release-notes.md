@@ -1,3 +1,4 @@
+* Aug. 12, 2021 Ver 3.0.0.8 fix freeze VS2022 Preview3 problem [#87](https://github.com/buchizo/ClaudiaIDE/issues/87)
 * Jun. 30, 2021 Ver 3.0.0.6 support Visual Studio 2022 preview 1
 * Jun. 30, 2021 Ver 2.2.19 fix [#84](https://github.com/buchizo/ClaudiaIDE/issues/84)
 * May. 28, 2021 Ver 2.2.18.1 add new `Background image limit to only editor window` option about [#78](https://github.com/buchizo/ClaudiaIDE/issues/78)
