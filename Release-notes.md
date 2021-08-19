@@ -1,3 +1,4 @@
+* Aug. 20, 2021 Ver 3.0.0.9 fix some issues
 * Aug. 12, 2021 Ver 3.0.0.8 fix freeze VS2022 Preview3 problem [#87](https://github.com/buchizo/ClaudiaIDE/issues/87)
 * Jun. 30, 2021 Ver 3.0.0.6 support Visual Studio 2022 preview 1
 * Jun. 30, 2021 Ver 2.2.19 fix [#84](https://github.com/buchizo/ClaudiaIDE/issues/84)
