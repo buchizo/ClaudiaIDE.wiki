@@ -1,3 +1,4 @@
+* Oct. 27, 2021 Ver 3.0.3 support tiled image [#32](https://github.com/buchizo/ClaudiaIDE/issues/32)
 * Oct. 26, 2021 Ver 3.0.2 fix [#89](https://github.com/buchizo/ClaudiaIDE/issues/89)
 * Sep. 8, 2021 Ver 3.0.1 support VS2022 and change to multitarget (separate vsix for VS2022 and VS2019)
 * Aug. 20, 2021 Ver 3.0.0.9 fix some issues
