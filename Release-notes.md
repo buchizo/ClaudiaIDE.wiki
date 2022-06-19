@@ -1,3 +1,4 @@
+* Jun. 19, 2022 Ver 3.0.8 fix [#120](https://github.com/buchizo/ClaudiaIDE/issues/120)
 * Jan. 22, 2022 Ver 3.0.7 fix [#111](https://github.com/buchizo/ClaudiaIDE/issues/111)
 * Jan. 19, 2022 Ver 3.0.6 fix [#109](https://github.com/buchizo/ClaudiaIDE/issues/109)
 * Nov. 10, 2021 Ver 3.0.5 update VSSDK for Visual Studio 2022 GA (17.0)
