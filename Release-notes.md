@@ -1,3 +1,4 @@
+* Sep, 10, 2022 Ver 3.1.3 fix [#128](https://github.com/buchizo/ClaudiaIDE/issues/128)
 * Aug. 18, 2022 Ver 3.1.2 fix slideshow/single each problem on wakeup
 * Aug. 15, 2022 Ver 3.1.0 add new feature from [PR](https://github.com/buchizo/ClaudiaIDE/pull/124)
 * Aug. 1, 2022 Ver 3.0.9 fix [#122](https://github.com/buchizo/ClaudiaIDE/issues/122)
