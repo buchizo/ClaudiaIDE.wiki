@@ -1,5 +1,6 @@
 | date | ver | description |
 --|--|--
+| Sep, 17, 2022 | 3.1.5 | fix initialize process [#131](https://github.com/buchizo/ClaudiaIDE/issues/131) |
 | Sep, 16, 2022 | 3.1.4 | fix stack overflow exception on invalid url of webapi/singleweb |
 | Sep, 10, 2022 | 3.1.3 | fix [#128](https://github.com/buchizo/ClaudiaIDE/issues/128) |
 | Aug. 18, 2022 | 3.1.2 | fix slideshow/single each problem on wakeup |
