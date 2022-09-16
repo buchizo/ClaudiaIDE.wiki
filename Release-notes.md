@@ -1,3 +1,4 @@
+* Sep, 16, 2022 Ver 3.1.4 fix stack overflow exception on invalid url of webapi/singleweb
 * Sep, 10, 2022 Ver 3.1.3 fix [#128](https://github.com/buchizo/ClaudiaIDE/issues/128)
 * Aug. 18, 2022 Ver 3.1.2 fix slideshow/single each problem on wakeup
 * Aug. 15, 2022 Ver 3.1.0 add new feature from [PR](https://github.com/buchizo/ClaudiaIDE/pull/124)
