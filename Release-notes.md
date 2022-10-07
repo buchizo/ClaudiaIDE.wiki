@@ -1,5 +1,6 @@
 | date | ver | description |
 --|--|--
+| Oct, 8, 2022 | 3.1.8 | fix [#138](https://github.com/buchizo/ClaudiaIDE/pull/138)
 | Oct, 1, 2022 | 3.1.7 | support dark theme and os color theme setting [PR](https://github.com/buchizo/ClaudiaIDE/pull/136) |
 | Sep, 24, 2022 | 3.1.6 | add `Toggle background image visibility` command menu [#134](https://github.com/buchizo/ClaudiaIDE/issues/134) |
 | Sep, 17, 2022 | 3.1.5 | fix initialize process [#131](https://github.com/buchizo/ClaudiaIDE/issues/131) |
