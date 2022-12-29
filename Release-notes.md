@@ -1,5 +1,6 @@
 | date | ver | description |
 --|--|--
+| Dec, 30, 2022 | 3.1.11 | Fix [#143](https://github.com/buchizo/ClaudiaIDE/issues/143) |
 | Dec, 5, 2022 | 3.1.10 | Fix webapi/slideshow initialize |
 | Nov, 3, 2022 | 3.1.9 | Support Visual Studio 2022 Arm64 (preview) |
 | Oct, 8, 2022 | 3.1.8 | [fix VSSDK version and light theme option apply](https://github.com/buchizo/ClaudiaIDE/pull/138) |
