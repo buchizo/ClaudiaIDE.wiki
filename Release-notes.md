@@ -1,5 +1,6 @@
 | date | ver | description |
 --|--|--
+| Jan, 23, 2023 | 3.1.14 | fix PixelFormats in SoftEdge |
 | Jan, 20, 2023 | 3.1.13 | remove MessageBox |
 | Jan, 12, 2023 | 3.1.12 | Fix [#145](https://github.com/buchizo/ClaudiaIDE/issues/145) |
 | Dec, 30, 2022 | 3.1.11 | Fix [#143](https://github.com/buchizo/ClaudiaIDE/issues/143) |
