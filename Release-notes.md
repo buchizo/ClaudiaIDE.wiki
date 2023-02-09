@@ -1,5 +1,6 @@
 | date | ver | description |
 --|--|--
+| Feb, 10, 2023 | 3.1.16 | Experimental support about animation gif and mp4 video file play in background [#64](https://github.com/buchizo/ClaudiaIDE/issues/64) |
 | Jan, 28, 2023 | 3.1.15 | Add reset solution settings menu [#149](https://github.com/buchizo/ClaudiaIDE/issues/149) |
 | Jan, 23, 2023 | 3.1.14 | fix PixelFormats in SoftEdge |
 | Jan, 20, 2023 | 3.1.13 | remove MessageBox |
