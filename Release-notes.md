@@ -1,5 +1,6 @@
 | date | ver | description |
 --|--|--
+| Feb, 22, 2023 | 3.1.19 | fix white padding button transparency |
 | Feb, 21, 2023 | 3.1.18 | fix scrollbar thumb transparency |
 | Feb, 19, 2023 | 3.1.17 | fix transparency [#153](https://github.com/buchizo/ClaudiaIDE/issues/153) |
 | Feb, 10, 2023 | 3.1.16 | Experimental support about animation gif and mp4 video file play in background [#64](https://github.com/buchizo/ClaudiaIDE/issues/64) |
