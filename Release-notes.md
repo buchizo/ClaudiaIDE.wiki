@@ -1,5 +1,6 @@
 | date | ver | description |
 --|--|--
+| Mar, 30, 2023 | 3.1.20 | fix VsVim caret and exception [#158](https://github.com/buchizo/ClaudiaIDE/issues/158) |
 | Feb, 22, 2023 | 3.1.19 | fix white padding button transparency |
 | Feb, 21, 2023 | 3.1.18 | fix scrollbar thumb transparency |
 | Feb, 19, 2023 | 3.1.17 | fix transparency [#153](https://github.com/buchizo/ClaudiaIDE/issues/153) |
