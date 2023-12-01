@@ -1,5 +1,6 @@
 | date | ver | description |
 --|--|--
+| Dec, 02, 2023 | 3.1.23 | add `image blur` feature [#167](https://github.com/buchizo/ClaudiaIDE/pull/167) |
 | Apr, 26, 2023 | 3.1.22 | fix slideshow fade-in/out animation with `expand to IDE` option [#162](https://github.com/buchizo/ClaudiaIDE/issues/162) |
 | Apr, 18, 2023 | 3.1.21 | fix childs transparency [#160](https://github.com/buchizo/ClaudiaIDE/issues/160) |
 | Mar, 30, 2023 | 3.1.20 | fix VsVim caret and exception popup [#158](https://github.com/buchizo/ClaudiaIDE/issues/158) |
