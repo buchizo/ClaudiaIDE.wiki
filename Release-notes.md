@@ -1,5 +1,6 @@
 | date | ver | description |
 --|--|--
+| Dec, 05, 2023 | 3.1.25 | add `image blur moethod` feature [#170](https://github.com/buchizo/ClaudiaIDE/pull/170) |
 | Dec, 04, 2023 | 3.1.24 | fix image format |
 | Dec, 02, 2023 | 3.1.23 | add `image blur` feature [#167](https://github.com/buchizo/ClaudiaIDE/pull/167) |
 | Apr, 26, 2023 | 3.1.22 | fix slideshow fade-in/out animation with `expand to IDE` option [#162](https://github.com/buchizo/ClaudiaIDE/issues/162) |
