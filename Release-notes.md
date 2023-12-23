@@ -1,5 +1,6 @@
 | date | ver | description |
 --|--|--
+| Dec, 24, 2023 | 3.1.28 | fix jagged image [#173](https://github.com/buchizo/ClaudiaIDE/issues/173) |
 | Dec, 15, 2023 | 3.1.26 | fix transparent target [#172](https://github.com/buchizo/ClaudiaIDE/issues/172) |
 | Dec, 05, 2023 | 3.1.25 | add `image blur moethod` feature [#170](https://github.com/buchizo/ClaudiaIDE/pull/170) |
 | Dec, 04, 2023 | 3.1.24 | fix image format |
