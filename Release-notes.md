@@ -1,5 +1,6 @@
 | date | ver | description |
 --|--|--
+| Jan, 16, 2024 | 3.1.32 | fix some issues [#181](https://github.com/buchizo/ClaudiaIDE/issues/181), [#182](https://github.com/buchizo/ClaudiaIDE/issues/182) |
 | Jan, 15, 2024 | 3.1.31 | fix transparency of background of text editor [#179](https://github.com/buchizo/ClaudiaIDE/issues/179) |
 | Jan, 12, 2024 | 3.1.30 | add new options [#172](https://github.com/buchizo/ClaudiaIDE/issues/172) |
 | Dec, 24, 2023 | 3.1.28 | fix jagged image [#173](https://github.com/buchizo/ClaudiaIDE/issues/173) |
