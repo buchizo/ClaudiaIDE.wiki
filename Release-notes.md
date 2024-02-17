@@ -1,5 +1,6 @@
 | date | ver | description |
 --|--|--
+| Feb, 18, 2024 | 3.1.35 | support sticky scroll background color [#189](https://github.com/buchizo/ClaudiaIDE/pull/189)
 | Jan, 27, 2024 | 3.1.34 | fix enumerator for slide show and support file changed events [#188](https://github.com/buchizo/ClaudiaIDE/pull/188) |
 | Jan, 21, 2024 | 3.1.33.1 | fix sticky scroll transparency in XAML editor [#184](https://github.com/buchizo/ClaudiaIDE/issues/184) |
 | Jan, 16, 2024 | 3.1.32 | fix some issues [#181](https://github.com/buchizo/ClaudiaIDE/issues/181), [#182](https://github.com/buchizo/ClaudiaIDE/issues/182) |
