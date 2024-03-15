@@ -1,5 +1,6 @@
 | date | ver | description |
 --|--|--
+| Mar, 16, 2024 | 3.1.37 | fix the transparent background of the +/- collapse control is wrong for VS17.9 [#193](https://github.com/buchizo/ClaudiaIDE/issues/193) |
 | Mar, 1, 2024 | 3.1.36 | fix MaxWidth and MaxHeight settings are ignored in Slideshow mode [#191](https://github.com/buchizo/ClaudiaIDE/issues/191) |
 | Feb, 18, 2024 | 3.1.35 | support sticky scroll background color [#189](https://github.com/buchizo/ClaudiaIDE/pull/189)
 | Jan, 27, 2024 | 3.1.34 | fix enumerator for slide show and support file changed events [#188](https://github.com/buchizo/ClaudiaIDE/pull/188) |
