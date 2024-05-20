@@ -1,5 +1,6 @@
 | date | ver | description |
 --|--|--
+| May, 20, 2024 | 3.1.40 | fix default editor background color |
 | May, 20, 2024 | 3.1.39 | support editor background color [#197](https://github.com/buchizo/ClaudiaIDE/issues/197) |
 | April, 25, 2024 | 3.1.38 | fix break point bar (GlyphMarginGrid) transparent [#195](https://github.com/buchizo/ClaudiaIDE/issues/195) |
 | Mar, 16, 2024 | 3.1.37 | fix the transparent background of the +/- collapse control is wrong for VS17.9 [#193](https://github.com/buchizo/ClaudiaIDE/issues/193) |
