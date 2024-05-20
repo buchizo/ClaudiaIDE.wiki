@@ -1,5 +1,6 @@
 | date | ver | description |
 --|--|--
+| May, 21, 2024 | 3.1.41 | refactoring color options |
 | May, 20, 2024 | 3.1.40 | fix default editor background color |
 | May, 20, 2024 | 3.1.39 | support editor background color [#197](https://github.com/buchizo/ClaudiaIDE/issues/197) |
 | April, 25, 2024 | 3.1.38 | fix break point bar (GlyphMarginGrid) transparent [#195](https://github.com/buchizo/ClaudiaIDE/issues/195) |
