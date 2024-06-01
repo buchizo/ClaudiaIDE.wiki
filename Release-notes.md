@@ -1,5 +1,6 @@
 | date | ver | description |
 --|--|--
+| June, 1, 2024 | 3.1.43 | fix crash on zero interval timer [#204](https://github.com/buchizo/ClaudiaIDE/issues/204) |
 | May, 25, 2024 | 3.1.42 | fix default theme editor background color on theme changed [#201](https://github.com/buchizo/ClaudiaIDE/issues/201) |
 | May, 21, 2024 | 3.1.41 | refactoring color options |
 | May, 20, 2024 | 3.1.40 | fix default editor background color |
