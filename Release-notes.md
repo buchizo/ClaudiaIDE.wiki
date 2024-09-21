@@ -1,6 +1,6 @@
 | date | ver | description |
 --|--|--
-| Sep, 22, 2024 | 3.1.45 | support JSONPath [[PR](https://github.com/buchizo/ClaudiaIDE/pull/212)] |
+| Sep, 22, 2024 | 3.1.45 | support JSONPath [PR](https://github.com/buchizo/ClaudiaIDE/pull/212) |
 | Aug, 15, 2024 | 3.1.44 | fix warning on startup [PR](https://github.com/buchizo/ClaudiaIDE/pull/209) |
 | June, 1, 2024 | 3.1.43 | fix crash on zero interval timer [#204](https://github.com/buchizo/ClaudiaIDE/issues/204) |
 | May, 25, 2024 | 3.1.42 | fix default theme editor background color on theme changed [#201](https://github.com/buchizo/ClaudiaIDE/issues/201) |
