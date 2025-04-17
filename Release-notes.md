@@ -1,5 +1,6 @@
 | date | ver | description |
 --|--|--
+| April, 18, 2025 | 3.1.46 | Added 'IncludeSubdirectories' setting to SlideShow [PR](https://github.com/buchizo/ClaudiaIDE/pull/217) |
 | Sep, 22, 2024 | 3.1.45 | support JSONPath [PR](https://github.com/buchizo/ClaudiaIDE/pull/212) |
 | Aug, 15, 2024 | 3.1.44 | fix warning on startup [PR](https://github.com/buchizo/ClaudiaIDE/pull/209) |
 | June, 1, 2024 | 3.1.43 | fix crash on zero interval timer [#204](https://github.com/buchizo/ClaudiaIDE/issues/204) |
