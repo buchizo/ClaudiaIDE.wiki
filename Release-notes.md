@@ -1,5 +1,6 @@
 | date | ver | description |
 --|--|--
+| June, 1, 2025 | 3.1.47 | Added 'CanonicalName' [PR](https://github.com/buchizo/ClaudiaIDE/pull/218) |
 | April, 18, 2025 | 3.1.46 | Added 'IncludeSubdirectories' setting to SlideShow [PR](https://github.com/buchizo/ClaudiaIDE/pull/217) |
 | Sep, 22, 2024 | 3.1.45 | support JSONPath [PR](https://github.com/buchizo/ClaudiaIDE/pull/212) |
 | Aug, 15, 2024 | 3.1.44 | fix warning on startup [PR](https://github.com/buchizo/ClaudiaIDE/pull/209) |
