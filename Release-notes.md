@@ -1,5 +1,6 @@
 | date | ver | description |
 --|--|--
+| May, 3, 2026 | 3.1.49 | Add `About new option for slideshow each` [PR](https://github.com/buchizo/ClaudiaIDE/pull/228)
 | Dec, 8, 2025 | 3.1.48 | Add `About Image Dialog` [PR1](https://github.com/buchizo/ClaudiaIDE/pull/221), [PR2](https://github.com/buchizo/ClaudiaIDE/pull/222) |
 | June, 1, 2025 | 3.1.47 | Added 'CanonicalName' [PR](https://github.com/buchizo/ClaudiaIDE/pull/218) |
 | April, 18, 2025 | 3.1.46 | Added 'IncludeSubdirectories' setting to SlideShow [PR](https://github.com/buchizo/ClaudiaIDE/pull/217) |
