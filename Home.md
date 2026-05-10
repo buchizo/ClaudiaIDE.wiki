@@ -31,6 +31,7 @@
 - Light theme and dark theme support
   - Individual settings for each
   - Can follow the OS system theme settings
+- Solution-specific configuration using `.claudiaide` file
 
 For setting details, please refer to [Settings](./Settings).
 
