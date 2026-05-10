@@ -32,7 +32,7 @@
   - Individual settings for each
   - Can follow the OS system theme settings
 
-For setting details, please refer to [Settings](Settings.md).
+For setting details, please refer to [Settings](./Settings.md).
 
 ## About Claudia
 
