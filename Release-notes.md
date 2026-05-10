@@ -91,8 +91,8 @@
 | Jul. 14, 2016 | 1.23 | Add image stretch feature and improve performance |
 | Jun. 1, 2016 | 1.22 | Add few language resource |
 | May. 4, 2016 | 1.21 | Maybe fixed VS2013 Update 5 issue  |
-| Apr. 5, 2016 | 1.19 | Additional support Visual Studio "15" Preview |
-| Sep. 3, 2015 | 1.18 | Add slideshow feature. |
+| Apr. 5, 2016 | 1.19 | Additional support Visual Studio "15" Preview<br>Can set specific max image size.|
+| Sep. 3, 2015 | 1.18 | Add slideshow feature. <br>Support Visual Studio 2012/2013/2015|
 | Jul. 25, 2015 | 1.16 | fixed issue #3. |
 | Nov. 21, 2014 | 1.15 | fixed problem on VS2012. |
 | Nov. 20, 2014 | 1.14 | Bug fix: center psition problem. |
