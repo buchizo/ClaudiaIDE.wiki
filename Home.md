@@ -1,4 +1,4 @@
-# ClaudiaIDE
+# ClaudiaIDE Wiki
 
 `ClaudiaIDE` is a Visual Studio extension for displaying images in the background of the editor.
 

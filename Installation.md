@@ -1,5 +1,3 @@
-# Installation
-
 To install ClaudiaIDE, you need to either do so through the Visual Studio Extensions Management menu or by directly running the VSIX file.
 
 ## From the Visual Studio Extensions Management Menu

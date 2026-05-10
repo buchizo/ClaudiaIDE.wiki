@@ -1,5 +1,3 @@
-# Troubleshoot
-
 ## The editor becomes choppy when scrolling
 
 Try enabling `Use hardware graphic acceleration if available` option in Visual Studio option dialog.
