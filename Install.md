@@ -11,9 +11,9 @@ Search for `ClaudiaIDE` in the Visual Studio `Extensions` - `Manage Extensions` 
 Download from the page corresponding to your Visual Studio version and run the VSIX file to install.
 
 - Visual Studio 2019
-- https://marketplace.visualstudio.com/items?itemName=kbuchi.ClaudiaIDE2019
+  - https://marketplace.visualstudio.com/items?itemName=kbuchi.ClaudiaIDE2019
 - Visual Studio 2022, Visual Studio 2026
-- https://marketplace.visualstudio.com/items?itemName=kbuchi.ClaudiaIDE
+  - https://marketplace.visualstudio.com/items?itemName=kbuchi.ClaudiaIDE
 
 # Uninstall
 
