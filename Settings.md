@@ -134,3 +134,36 @@ Used when **Image background type** is `WebApi`.
 | API Endpoint | string | *(empty)* | URL of the API that returns a JSON object containing the image URL. |
 | JSON-Key | string | *(empty)* | Key in the JSON response whose value is the image URL. Common examples: `url`, `src`, `img`, `image`. JSONPath expressions are also supported, e.g. `$.images[0].url`. |
 | Download Interval | TimeSpan | `00:05:00` | How often the API is called to fetch the next image. Format: `HH:mm:ss`. |
+
+---
+
+### Examples
+
+- Default
+  - Image Stretch: `None`
+  - Horizontal Alignment: `Right`
+  - Vertical Alignment: `Bottom`
+  - Opacity: `0.35`
+    ![ex1](images/settings/ex1.png)
+- Expand to IDE
+  - Expand to IDE: `true`
+  - Image Stretch: `UniformToFill`
+    ![ex2](images/settings/ex2.png)
+- Sticky scroll and content margin
+  - Is transparent to content margin: `false`
+  - Is transparent to sticky scroll: `false`
+    ![ex3](images/settings/ex3.png)
+  - Is transparent to content margin: `true`
+  - Is transparent to sticky scroll: `true`
+  - Sticky scroll background color: `#a0c02020`
+    ![ex4](images/settings/ex4.png)
+
+---
+
+## Tips
+
+- Is it not possible to display a background image in Solution Explorer?
+  - ClaudiaIDE support to only text editor background or IDE.
+  - However, by using the `Expand to IDE` option in conjunction with other transparency extensions, you can set a background image for the entire IDE, including the Solution Explorer.
+    - [Transparency Theme](https://marketplace.visualstudio.com/items?itemName=pengweiqhca.transparency)
+  - In principle, by setting the transparency of the area where you want to display the image to 0 in the theme editor, the background becomes transparent, and the image displayed at the bottom (i.e., the IDE itself) will be displayed.
