@@ -1,5 +1,7 @@
 | date | ver | description |
 --|--|--
+| Sep, 1, 2026 | 3.1.51 | fixed transparency bug with other 32bit color formats and Soft Edge [PR](https://github.com/buchizo/ClaudiaIDE/pull/232)
+| Jun, 20, 2026 | 3.1.50 | migrate to sdk style
 | May, 3, 2026 | 3.1.49 | Add `About new option for slideshow each` [PR](https://github.com/buchizo/ClaudiaIDE/pull/228)
 | Dec, 8, 2025 | 3.1.48 | Add `About Image Dialog` [PR1](https://github.com/buchizo/ClaudiaIDE/pull/221), [PR2](https://github.com/buchizo/ClaudiaIDE/pull/222) |
 | June, 1, 2025 | 3.1.47 | Added 'CanonicalName' [PR](https://github.com/buchizo/ClaudiaIDE/pull/218) |
