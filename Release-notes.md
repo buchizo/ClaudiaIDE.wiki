@@ -1,5 +1,6 @@
 | date | ver | description |
 --|--|--
+| Oct, 5, 2026 | 3.1.52 | fixed initial background for main dock with expanded mode [PR](https://github.com/buchizo/ClaudiaIDE/pull/235)
 | Sep, 1, 2026 | 3.1.51 | fixed transparency bug with other 32bit color formats and Soft Edge [PR](https://github.com/buchizo/ClaudiaIDE/pull/232)
 | Jun, 20, 2026 | 3.1.50 | migrate to sdk style
 | May, 3, 2026 | 3.1.49 | Add `About new option for slideshow each` [PR](https://github.com/buchizo/ClaudiaIDE/pull/228)
